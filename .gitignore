@@ -1,0 +1,16 @@
+# Ignore virtual environment folders
+Pierre/Lib/
+Pierre/Scripts/
+Pierre/Include/
+Pierre/pyvenv.cfg
+
+# Ignore OS files
+*.DS_Store
+Thumbs.db
+
+# Ignore compiled binaries
+*.dll
+*.pyd
+*.so
+*.exe
+
