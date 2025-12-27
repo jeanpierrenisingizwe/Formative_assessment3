@@ -1,0 +1,9 @@
+timestamp,annual_income,debt_to_income_ratio,credit_score,loan_amount,interest_rate,gender,marital_status,education_level,employment_status,loan_purpose,grade_subgrade,prediction,probability
+NDIZEYE Patrick,85000,15000,0.25,750,8.5,Male,Married,Bachelor's,Employed,Home,A1,1,0.796972336627732,2025-12-27 11:02:47
+John Doe,75000,25000,0.35,720,10.5,Female,Divorced,Bachelor's,Employed,Business,A1,1.0,0.5563602658936608,2025-12-27 11:12:32
+Jane Smith,60000,15000,0.25,680,12.0,Female,Divorced,Bachelor's,Employed,Business,A1,1.0,0.7105682489096204,2025-12-27 11:12:32
+2025-12-27 11:21:09,NDIZEYE Patrick,85000,25000,0.95,400,10,Male,Single,Bachelor's,Employed,Business,A1,0,0.1074305763248878
+2025-12-27 11:24:06,John Doe,75000,25000,0.35,720,10.5,Female,Divorced,Bachelor's,Employed,Business,A1,1.0,0.5563602658936608
+2025-12-27 11:24:06,Jane Smith,60000,15000,0.25,680,12.0,Female,Divorced,Bachelor's,Employed,Business,A1,1.0,0.7105682489096204
+2025-12-27 11:43:46,John Doe,75000,25000,0.35,720,10.5,Female,Divorced,Bachelor's,Employed,Business,A1,1.0,0.5563602658936608
+2025-12-27 11:43:46,Jane Smith,60000,15000,0.25,680,12.0,Female,Divorced,Bachelor's,Employed,Business,A1,1.0,0.7105682489096204
